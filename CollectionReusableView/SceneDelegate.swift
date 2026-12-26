@@ -12,6 +12,7 @@ enum Scene {
 	case collection
 	case sectionProvider
 	case sectionProviderConfiguration
+	case multiple
 }
 
 class SceneDelegate: UIResponder, UIWindowSceneDelegate {
@@ -22,7 +23,7 @@ class SceneDelegate: UIResponder, UIWindowSceneDelegate {
 		guard let windowScene = (scene as? UIWindowScene) else { return }
 		window = UIWindow(windowScene: windowScene)
 		
-		window?.rootViewController = assembly(scene: .sectionProviderConfiguration)
+		window?.rootViewController = assembly(scene: .multiple)
 		window?.makeKeyAndVisible()
 	}
 }
@@ -38,6 +39,8 @@ extension SceneDelegate {
 			return SectionProviderViewController()
 		case .sectionProviderConfiguration:
 			return SectionProviderConfigurationViewController()
+		case .multiple:
+			return MultipleSectionsViewController()
 		}
 	}
 }

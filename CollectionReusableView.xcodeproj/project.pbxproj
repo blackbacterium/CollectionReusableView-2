@@ -19,6 +19,7 @@
 		06D6C8EF2D0CC08B0026AFEB /* ConfigurationViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 06D6C8EE2D0CC0810026AFEB /* ConfigurationViewController.swift */; };
 		06D6C8F12D0CC1F10026AFEB /* SectionProviderViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 06D6C8F02D0CC1E00026AFEB /* SectionProviderViewController.swift */; };
 		06D6C8F32D0CC2120026AFEB /* SectionProviderConfigurationViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 06D6C8F22D0CC2050026AFEB /* SectionProviderConfigurationViewController.swift */; };
+		596647E230E02E74007168A8 /* MultipleSectionsViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 596647E130E02E74007168A8 /* MultipleSectionsViewController.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
@@ -36,6 +37,7 @@
 		06D6C8EE2D0CC0810026AFEB /* ConfigurationViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ConfigurationViewController.swift; sourceTree = "<group>"; };
 		06D6C8F02D0CC1E00026AFEB /* SectionProviderViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SectionProviderViewController.swift; sourceTree = "<group>"; };
 		06D6C8F22D0CC2050026AFEB /* SectionProviderConfigurationViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SectionProviderConfigurationViewController.swift; sourceTree = "<group>"; };
+		596647E130E02E74007168A8 /* MultipleSectionsViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MultipleSectionsViewController.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -74,6 +76,7 @@
 				06D6C8EE2D0CC0810026AFEB /* ConfigurationViewController.swift */,
 				06D6C8F02D0CC1E00026AFEB /* SectionProviderViewController.swift */,
 				06D6C8F22D0CC2050026AFEB /* SectionProviderConfigurationViewController.swift */,
+				596647E130E02E74007168A8 /* MultipleSectionsViewController.swift */,
 				0651803F2D08076C00A3A5E1 /* SupplementaryItem */,
 				065180342D06A9E600A3A5E1 /* Assets.xcassets */,
 				065180362D06A9E600A3A5E1 /* LaunchScreen.storyboard */,
@@ -172,6 +175,7 @@
 				06D6C8F32D0CC2120026AFEB /* SectionProviderConfigurationViewController.swift in Sources */,
 				0651802E2D06A9E400A3A5E1 /* SceneDelegate.swift in Sources */,
 				068D7B582D0921E30050FF2E /* SectionBackgroundDecorationView.swift in Sources */,
+				596647E230E02E74007168A8 /* MultipleSectionsViewController.swift in Sources */,
 				068D7B562D0919420050FF2E /* SectionFooterView.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
